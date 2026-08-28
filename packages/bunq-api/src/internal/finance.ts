@@ -80,7 +80,7 @@ export const decodePaginationCursors = (
       });
     }
     try {
-      const cursorValue = new URL(rawUrl).searchParams.get(parameter);
+      const cursorValue = new URL(rawUrl, "https://api.bunq.invalid").searchParams.get(parameter);
       if (cursorValue === null || cursorValue === "") throw new Error("missing cursor");
       return cursorValue;
     } catch (cause) {
