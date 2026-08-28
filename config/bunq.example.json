@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "connections": [
+    {
+      "id": "personal",
+      "environment": "sandbox",
+      "apiKeyFile": "/run/secrets/bunq_personal_api_key",
+      "contextFile": "/data/personal.json",
+      "deviceDescription": "bunq-mcp personal"
+    },
+    {
+      "id": "business",
+      "environment": "sandbox",
+      "apiKeyFile": "/run/secrets/bunq_business_api_key",
+      "contextFile": "/data/business.json",
+      "deviceDescription": "bunq-mcp business"
+    }
+  ]
+}

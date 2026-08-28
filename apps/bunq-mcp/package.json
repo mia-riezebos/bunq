@@ -1,0 +1,23 @@
+{
+  "name": "@mia-riezebos/bunq-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "bunq-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "lint": "biome check .",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@mia-riezebos/bunq-api": "workspace:*",
+    "@modelcontextprotocol/node": "2.0.0",
+    "@modelcontextprotocol/server": "2.0.0",
+    "effect": "4.0.0-rc.112",
+    "zod": "4.4.3"
+  }
+}
